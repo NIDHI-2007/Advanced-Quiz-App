@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    background:white;
+    width:400px;
+    padding:30px;
+    border-radius:15px;
+    text-align: center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.progress-container{
+    width: 100%;
+    flex:1;
+    height: 10px;
+    background: #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-bar{
+    height:100%;
+    width:0%;
+    background:#667eea;
+    transition:width 0.3s ease;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+}
+
+#timer{
+    background: #667eea;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+#question{
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.options{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+
+.option{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius: 8px;
+    cursor:pointer;
+    background:#f9f9f9;
+    transition:0.3s;
+}
+
+.option:hover{
+    background:#667eea;
+    color:white;
+    transform: translateY(-2px);
+}
+
+.correct{
+    background: #4caf50;
+    color:white;
+}
+
+.wrong{
+    background:#f44336;
+    color:white;
+}
+
+#nextBtn{
+    margin-top: 20px;
+    padding:12px 20px;
+    border:none;
+    background:#667eea;
+    color:white;
+    border-radius: 8px;
+    cursor:pointer;
+    font-size:16px;
+    transition: transform 0.15s ease, background 0.2s ease;
+}
+
+#nextBtn:active{
+    transform:scale(1.1);
+}
+
+#nextBtn:hover{
+    background:#5a67d8;
+}
+
+.footer{
+    margin-top:20px;
+}
+
+#score{
+    font-weight:bold;
+}
+
+.container h1{
+    margin-bottom:8px;
+}
+
+#restartBtn{
+    margin-left: 5px;
+    display: none;
+    border:none;
+    background: #667eea;
+    color:white;
+    padding:10px;
+    border-radius:50%;
+    cursor:pointer;
+    font-size: 16px;
+    transition:0.3s
+}
+
+#restartBtn:hover{
+    background:#5a67d8;
+    transform:rotate(90deg);
+}
+
+#restartBtn:active{
+    transform:scale(0.9);
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+
+/* #timer{
+    margin-left: auto;
+} */
